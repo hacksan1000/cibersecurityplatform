@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "82IDQ2dQ3OXUTUZ9aae7Zec1W6IpxrG1PPV6Gz40Mvg=",
+  "Source": "cibersecurityplatform.WebApi",
+  "BasePath": "_content/cibersecurityplatform.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,11 @@
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/bin/Debug/net8.0/cibersecurityplatform.Domain.deps.json
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/bin/Debug/net8.0/cibersecurityplatform.Domain.dll
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/bin/Debug/net8.0/cibersecurityplatform.Domain.pdb
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/obj/Debug/net8.0/cibersecurityplatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/obj/Debug/net8.0/cibersecurityplatform.Domain.AssemblyInfoInputs.cache
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/obj/Debug/net8.0/cibersecurityplatform.Domain.AssemblyInfo.cs
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/obj/Debug/net8.0/cibersecurityplatform.Domain.csproj.CoreCompileInputs.cache
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/obj/Debug/net8.0/cibersecurityplatform.Domain.dll
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/obj/Debug/net8.0/refint/cibersecurityplatform.Domain.dll
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/obj/Debug/net8.0/cibersecurityplatform.Domain.pdb
+/home/gengar/Desktop/cibersecurityplatform/src/Domain/obj/Debug/net8.0/ref/cibersecurityplatform.Domain.dll

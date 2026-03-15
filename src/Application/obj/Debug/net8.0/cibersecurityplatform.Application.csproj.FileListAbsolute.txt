@@ -1,0 +1,12 @@
+/home/gengar/Desktop/cibersecurityplatform/src/Application/bin/Debug/net8.0/cibersecurityplatform.Application.deps.json
+/home/gengar/Desktop/cibersecurityplatform/src/Application/bin/Debug/net8.0/cibersecurityplatform.Application.dll
+/home/gengar/Desktop/cibersecurityplatform/src/Application/bin/Debug/net8.0/cibersecurityplatform.Application.pdb
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/cibersecurityplatform.Application.csproj.AssemblyReference.cache
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/cibersecurityplatform.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/cibersecurityplatform.Application.AssemblyInfoInputs.cache
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/cibersecurityplatform.Application.AssemblyInfo.cs
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/cibersecurityplatform.Application.csproj.CoreCompileInputs.cache
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/cibersecurityplatform.Application.dll
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/refint/cibersecurityplatform.Application.dll
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/cibersecurityplatform.Application.pdb
+/home/gengar/Desktop/cibersecurityplatform/src/Application/obj/Debug/net8.0/ref/cibersecurityplatform.Application.dll

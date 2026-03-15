@@ -1,0 +1,6 @@
+@cibersecurityplatform.WebApi_HostAddress = http://localhost:5079
+
+GET {{cibersecurityplatform.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
